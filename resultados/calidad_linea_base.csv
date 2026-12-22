@@ -1,0 +1,6 @@
+segmento,n,auc,score_medio,tasa_real,aprobados,mora_aprob
+todos,35000,0.727,0.2815,0.2838,0.6616,0.1812
+region=costa,16791,0.7279,0.2776,0.2799,0.6661,0.177
+region=insular,1409,0.7209,0.2788,0.3066,0.6643,0.1998
+region=oriente,3501,0.7137,0.326,0.3473,0.5918,0.2249
+region=sierra,13299,0.7269,0.275,0.2696,0.674,0.1745

@@ -1,0 +1,2 @@
+harness,harness_sha,job_total_s_mediana,job_total_s_corridas,lote_filas,lote_segundos_lote,lote_ms_por_1000,lote_segundos_corridas,individual_p50_ms,individual_p95_ms,usd_job,usd_por_1000_predicciones
+b-1.1,b93bd7ceb35b,7.347178147000022,9.10 / 7.35 / 7.29,5000,0.012,2.404,0.012 / 0.011 / 0.034,3.383,19.529,0.000714308986513891,0.0001428617973027782
